@@ -1,0 +1,21 @@
+# dependencies
+**/node_modules/
+
+# playwright-mcp artifacts
+.playwright-mcp/
+
+# unrelated MCP tool directory
+claude-talk-to-figma-mcp/
+
+# next.js (nested project handles its own via team-app/.gitignore)
+**/.next/
+**/out/
+**/build/
+
+# env files
+**/.env*
+
+# misc
+.DS_Store
+**/*.pem
+*.log
